@@ -247,7 +247,7 @@ This project is licensed under the MIT License.
 ## 👤 Author
 
 **Matheus Mendes de Brito**
-- LinkedIn: [linkedin.com/in/matheusmendesb01](https://linkedin.com/in/matheusmendesb01)
+- LinkedIn: [linkedin.com/in/matheusmendesb01](https://www.linkedin.com/in/matheusmb01/)
 - GitHub: [@MatheusHJDA](https://github.com/MatheusHJDA)
 - Email: matheusmbrito701@gmail.com
 
